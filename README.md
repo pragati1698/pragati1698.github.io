@@ -1,113 +1,65 @@
-# Pragati Kumar | AI Systems & Enterprise Engineering
+# Pragati Kumar | AI Solutions Engineer · Enterprise AI
 
-I build applied AI systems that solve operational problems — from enterprise knowledge assistants and workflow automation to reliable, controlled agent execution.
+I translate complex business requirements into secure enterprise AI and automation solutions. With 4+ years of experience across software engineering, enterprise implementation, and technical leadership, I focus on the full delivery lifecycle: technical discovery, solution architecture, implementation, evaluation, stakeholder alignment, and deployment readiness.
 
-My work combines **software engineering, stakeholder requirements, enterprise integration, distributed systems, and agent reliability**. This portfolio highlights the architectures, implementation decisions, and measured outcomes behind selected projects.
+**[Live Portfolio](https://pragati1698.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/pragatikr)** · **[Résumé](assets/Pragati_Kumar_Resume.pdf)**
 
-**[Live Portfolio](https://pragati1698.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/pragatikr)** · **[GitHub](https://github.com/pragati1698)**
+## Selected work
 
-## Website Preview
+### InsideDOT Assistant — Enterprise AI leadership
+Technical lead for an ongoing enterprise generative AI initiative at the Connecticut Department of Transportation. My work covers knowledge integration, solution design, stakeholder coordination, grounded-response evaluation, permission validation, UAT, and deployment readiness.
 
-<a href="https://pragati1698.github.io/">
-  <img src="assets/portfolio-preview.png" alt="Pragati Kumar's AI engineering portfolio homepage" width="700">
-</a>
+**Focus:** Copilot Studio · SharePoint · AI governance · LLM evaluation · Technical leadership
 
-## Featured Engineering Work
+[Read the case study](case-studies/enterprise-ai.html)
 
-### Agent Hands — Controlled AI Agent Execution
+### EEO Reporting Automation — Microsoft featured
+Transformed a four-hour manual reporting process into a 15-minute automated workflow, reducing processing time by approximately **94%**. The project was featured in Microsoft's Keeping It Real with Power Automate series.
 
-An LLM-assisted browser automation system that discovers workflows, records validated typed capabilities, and replays them through an independent deterministic engine **without additional model calls**. The constrained fictional banking demo includes code-owned policy, checkpoint verification, sanitized evidence, and same-session human handoff.
+**Focus:** Power Automate · Power Apps · Power BI · Office Scripts · Business transformation
 
-**Technologies:** Python · Playwright · Pydantic · LLM API · pytest
+[Read the case study](case-studies/eeo-automation.html) · [Microsoft feature](https://lnkd.in/e2C2AeGZ)
 
-[Source code](https://github.com/pragati1698/agent-hands) · [Portfolio case study](case-studies/agent-hands.html)
+### Agent Hands — Secure AI agent execution
+A Python-based computer-use system separating LLM-assisted workflow discovery from deterministic execution. Typed workflow artifacts, action policies, checkpoint verification, and human handoff help bound agent behavior.
 
-### Enterprise AI Assistants — Applied AI Delivery
+**Focus:** Python · Playwright · Pydantic · LLM APIs · Agent architecture
 
-Designed and developed enterprise Copilot Studio solutions connecting organizational knowledge and request-routing workflows. Work spans requirements, integration, access considerations, testing, and deployment preparation. **No completed production rollout is claimed.**
+[Read the case study](case-studies/agent-hands.html) · [Source code](https://github.com/pragati1698/agent-hands)
 
-**Technologies:** Microsoft Copilot Studio · SharePoint · Power Automate · Enterprise data
+### Incident Reporting Modernization — Technical advisory
+Led technical discovery and solution architecture assessment for an enterprise incident reporting workflow, evaluating external authentication, access controls, licensing, platform options, and long-term maintainability.
 
-[Portfolio case study](case-studies/enterprise-ai.html)
+**Focus:** Solution architecture · Requirements gathering · Power Apps · Power Pages · Dataverse
 
-## Experience & Measurable Engineering Impact
+[Read the case study](case-studies/incident-reporting.html)
 
-- Built Kubernetes-backed Selenium test infrastructure supporting **200 parallel sessions**, reducing one regression workflow from **6 hours to 3 minutes**.
-- Created a Python/NLP pipeline analyzing **1,000+ survey responses** for themes and sentiment.
-- Built AI and automation integrations using Python, SQL Server, SharePoint, Copilot Studio and Microsoft Power Platform.
+## Selected outcomes
 
-Figures reflect prior resume documentation and should be validated against original records before broad external use.
+- **94% reduction** in EEO reporting processing time (4 hours to 15 minutes).
+- **Microsoft recognition** for enterprise workflow automation.
+- Developed a Python/NLP pipeline analyzing **1,000+ employee survey responses** for themes and sentiment.
+- Technical leadership of an ongoing enterprise AI knowledge initiative.
 
-## Education & Professional Development
+## Technical expertise
 
-- **Stanford University — Probability for AI (2026):** Coursework **in progress**. This is a course, not a Stanford degree.
-- **Microsoft Copilot Agents Architecture Bootcamp Graduate Badge (September 2026):** Earned a graduate credential issued by **Global AI Community** for the Copilot Agents Architecture Bootcamp. Covers hands-on AI agent architecture and implementation. The issuing organization is Global AI Community.
-- **Stevens Institute of Technology:** M.S. Computer Science (2023), GPA 3.9/4.0.
-- **Savitribai Phule Pune University:** B.E. Computer Science (2020).
-- **AWS Certified Cloud Practitioner:** Previously earned professional credential.
-
-## Project Structure
-
-```text
-.
-├── index.html
-├── README.md
-├── .nojekyll
-├── case-studies/
-│   ├── agent-hands.html
-│   └── enterprise-ai.html
-└── assets/
-    ├── styles.css
-    ├── site.js
-    ├── favicon.svg
-    ├── portfolio-preview.png
-    ├── social-preview.png
-    └── Pragati_Kumar_Resume.pdf
-```
-
-This is a static, dependency-free HTML/CSS/JavaScript website. It requires no app server, build step, external SDK or API key. The `social-preview.png` file powers the LinkedIn/Open Graph sharing thumbnail.
-
-## Run Locally
-
-Open `index.html` in a browser, or from the repository root run:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit http://localhost:8000/.
-
-## Publish & Update on GitHub Pages
-
-This repository is intended to publish at **https://pragati1698.github.io/**.
-
-1. The repository must be named `pragati1698.github.io`, and `index.html` must be in the **repository root**.
-2. Open **Settings → Pages → Build and deployment** and select **Deploy from a branch**, `main`, `/ (root)`.
-3. Push or commit changes on `main` to trigger another deployment. No new site or Pages setting is required.
-4. When deployment finishes, check the live site, both case studies, and the resume link. Use a hard refresh if your browser shows older content.
-5. To update LinkedIn's link preview, refresh its cached preview using [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/). Existing Featured cards may need to be removed and re-added if LinkedIn doesn't refresh them.
-
-If replacing an existing file through GitHub's web interface, preserve its exact path and filename. For multiple updated files, **GitHub Desktop** is the most reliable method: clone the repository, replace files, commit, and push.
-
-## Update Content
-
-| Content | File |
+| Area | Capabilities |
 | --- | --- |
-| About, featured work, professional development | `index.html` |
-| Website layout, colors, responsive behavior | `assets/styles.css` |
-| Navigation and motion | `assets/site.js` |
-| Agent Hands technical story | `case-studies/agent-hands.html` |
-| Enterprise AI case study | `case-studies/enterprise-ai.html` |
-| Public resume download | `assets/Pragati_Kumar_Resume.pdf` |
-| GitHub README screenshot | `assets/portfolio-preview.png` |
-| LinkedIn/share-card thumbnail | `assets/social-preview.png` and `og:image` in `index.html` |
+| Solutions engineering | Technical discovery, requirements gathering, solution architecture, proofs of concept, technical advisory, enterprise integrations |
+| Applied AI | LLM applications, AI agents, prompt engineering, knowledge grounding, evaluation, NLP |
+| Enterprise implementation | Stakeholder management, AI governance, access controls, user acceptance testing, deployment readiness |
+| Platforms and engineering | Copilot Studio, Power Platform, SharePoint, Dataverse, Python, Java, JavaScript/TypeScript, SQL, REST APIs, Azure, AWS |
 
-## Privacy & Accuracy
+## Education and professional development
 
-- Employer-specific descriptions are generalized; do not publish CTDOT source code, internal links, private screenshots, sensitive architecture, secrets or data exports.
-- Review employment communications and branding requirements before publishing or expanding a work case study.
-- Public-facing resume excludes a personal phone number.
-- Stanford coursework is listed as in progress. The **Copilot Agents Architecture Bootcamp Graduate Badge** is attributed to its issuer, **Global AI Community**.
-- Describe in-development agents as prototypes/pilots until launch, user validation, and production outcomes are established.
+- M.S. Computer Science — Stevens Institute of Technology, 2023 (GPA 3.9/4.0)
+- B.E. Computer Science — Savitribai Phule Pune University, 2020
+- Microsoft Copilot Agents Architecture Bootcamp Graduate Badge — issued by Global AI Community, 2026
+- AWS Certified Cloud Practitioner — previously earned credential
+- Stanford Probability for AI — coursework in progress (not a degree)
 
-**Building useful AI systems with bounded authority, real integrations, and measurable outcomes.**
+## About this portfolio
+
+This is a static HTML, CSS, and JavaScript website published with GitHub Pages. Employer-related case studies describe contributions and engineering approaches at a high level; confidential information is excluded. Initiatives still in development or assessment are not portrayed as completed production deployments.
+
+**[Visit the live portfolio](https://pragati1698.github.io/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/pragatikr)**
