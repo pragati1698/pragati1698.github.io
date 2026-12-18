@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7f1">
+  <meta name="description" content="Enterprise incident reporting modernization: technical discovery, solution architecture assessment, external access, licensing, governance and maintainability.">
+  <title>Incident Reporting Modernization — Pragati Kumar</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script defer src="../assets/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="top-rule" data-progress aria-hidden="true"></div>
+<header class="site-header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="../index.html" aria-label="Pragati Kumar homepage">
+      <span class="brand-mark">pk.</span>
+      <span>
+        <span class="brand-name">Pragati Kumar</span>
+        <span class="brand-role">AI Solutions Engineer · Enterprise AI</span>
+      </span>
+    </a>
+    <div class="nav-links" data-nav-links id="main-nav">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#case-studies">Case studies</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="../assets/Pragati_Kumar_Resume.pdf" download>Resume ↗</a>
+    <button class="mobile-menu-toggle" data-menu-toggle aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false">
+      <span class="burger" aria-hidden="true"></span>
+    </button>
+  </nav>
+</header>
+<main id="main">
+  <section class="article-hero">
+    <div class="container">
+      <a class="back-link" href="../index.html#case-studies">← All work</a>
+      <div class="eyebrow"><span class="dot"></span>Enterprise modernization / Technical advisory</div>
+      <h1>Modernizing incident reporting without overlooking enterprise constraints.</h1>
+      <p>Leading technical discovery and solution architecture assessment for a reporting workflow that must support field users, external participants, secure data handling, and reliable operational notifications.</p>
+      <div class="article-meta">
+        <span>Solution architecture</span>
+        <span>Power Apps · Power Pages · Dataverse</span>
+        <span>Assessment / validation</span>
+      </div>
+    </div>
+  </section>
+  <div class="container article-layout">
+    <aside class="article-aside" aria-label="On this page">
+      <div class="aside-label">In this case study</div>
+      <a href="#challenge">Business challenge</a>
+      <a href="#role">My contribution</a>
+      <a href="#options">Architecture options</a>
+      <a href="#tradeoffs">Decision criteria</a>
+      <a href="#validation">Validation plan</a>
+      <a href="#outcome">Recommendation</a>
+    </aside>
+    <article class="article-body">
+      <section id="challenge">
+        <h2>The business challenge</h2>
+        <p>Incident reporting must make it easy for field personnel to capture an incident, provide supporting information, and notify the appropriate stakeholders. The existing process presented opportunities to modernize data capture, routing, and long-term maintenance.</p>
+        <p>External participants introduced a particularly important design requirement: the platform would need to support appropriate access without creating an unsustainable account-management or licensing burden.</p>
+        <div class="article-callout"><strong>Design principle:</strong> Modernization should make the workflow more dependable and easier to operate, not simply introduce additional technology.</div>
+      </section>
+      <section id="role">
+        <h2>My contribution</h2>
+        <p>At the Connecticut Department of Transportation, I led technical discovery and evaluated implementation options for incident reporting modernization. My responsibilities included stakeholder discussions, requirements analysis, platform feasibility, architecture tradeoffs, access and licensing considerations, and recommendations for a phased approach.</p>
+        <div class="process-steps">
+          <div class="process-step"><span class="badge-num">01</span><div><strong>Understand user and business needs</strong><p>Clarify mobile submission requirements, supporting information, notification expectations, and the needs of internal and external users.</p></div></div>
+          <div class="process-step"><span class="badge-num">02</span><div><strong>Assess the existing solution</strong><p>Identify stability and maintainability improvements that can be made within the current platform before considering a broader replacement.</p></div></div>
+          <div class="process-step"><span class="badge-num">03</span><div><strong>Evaluate alternatives</strong><p>Compare Power Apps and SharePoint against a Power Pages and Dataverse approach, taking authentication, access, licensing, and support into account.</p></div></div>
+          <div class="process-step"><span class="badge-num">04</span><div><strong>Define a focused proof of concept</strong><p>Identify a representative end-to-end submission scenario that would test the major feasibility assumptions.</p></div></div>
+          <div class="process-step"><span class="badge-num">05</span><div><strong>Recommend a phased delivery approach</strong><p>Preserve continuity of the existing workflow while validating whether a different architecture is justified by long-term needs.</p></div></div>
+        </div>
+      </section>
+      <section id="options">
+        <h2>Architecture alternatives</h2>
+        <h3>Option A: Improve the existing Power Apps and SharePoint solution</h3>
+        <p>Retain a familiar application and existing organizational ecosystem while improving the underlying data workflow and supportability. This can minimize disruption for established internal users, but external access and lifecycle management remain important considerations.</p>
+        <h3>Option B: Evaluate Power Pages and Dataverse</h3>
+        <p>Consider a purpose-designed external submission experience backed by structured enterprise data. This approach requires careful validation of authentication, platform availability, licensing, access controls, and operational ownership before recommending a broader rebuild.</p>
+        <p>The appropriate choice depends on validated user needs and total operational cost—not simply on which platform has more capabilities.</p>
+      </section>
+      <section id="tradeoffs">
+        <h2>Decision criteria</h2>
+        <ul>
+          <li><strong>User experience:</strong> Can field users submit reports reliably from mobile devices?</li>
+          <li><strong>External access:</strong> Is authentication feasible for the intended user population?</li>
+          <li><strong>Governance:</strong> Can access to incident records and supporting information be controlled appropriately?</li>
+          <li><strong>Licensing:</strong> Is the long-term cost sustainable for the expected usage model?</li>
+          <li><strong>Maintainability:</strong> Can the organization support and evolve the application without excessive administrative effort?</li>
+          <li><strong>Business continuity:</strong> Can improvements be phased without unnecessary disruption?</li>
+        </ul>
+      </section>
+      <section id="validation">
+        <h2>Proof-of-concept plan</h2>
+        <p>I defined a limited validation scenario to test the critical assumptions before committing to a larger implementation:</p>
+        <div class="process-steps">
+          <div class="process-step"><span class="badge-num">01</span><div><strong>Authenticate a representative user</strong><p>Validate that the supported external access model is practical and appropriately controlled.</p></div></div>
+          <div class="process-step"><span class="badge-num">02</span><div><strong>Submit a representative report</strong><p>Test a mobile-friendly submission with supporting information or a sample attachment.</p></div></div>
+          <div class="process-step"><span class="badge-num">03</span><div><strong>Validate data handling and routing</strong><p>Confirm that the test scenario supports expected record handling and notification behavior.</p></div></div>
+          <div class="process-step"><span class="badge-num">04</span><div><strong>Review feasibility</strong><p>Evaluate access, licensing, support effort, and stakeholder feedback before choosing a target architecture.</p></div></div>
+        </div>
+        <p>This is a proposed validation plan, not a claim that a replacement system has been deployed.</p>
+      </section>
+      <section id="outcome">
+        <h2>Recommendation and business value</h2>
+        <div class="article-callout"><strong>Phased recommendation:</strong> Prioritize improvements that keep the existing solution operational while evaluating the feasibility and long-term sustainability of a dedicated external submission architecture.</div>
+        <p>This approach avoids prematurely committing to a costly redesign, makes tradeoffs visible to stakeholders, and supports a better-informed solution decision.</p>
+        <p>The project demonstrates my ability to perform technical discovery, compare enterprise architecture options, communicate implementation risks, and translate operational requirements into a practical delivery strategy.</p>
+        <p><strong>Status:</strong> Architecture assessment and proof-of-concept planning. This public summary excludes private system details, records, internal workflows, and organization-specific configurations.</p>
+      </section>
+    </article>
+  </div>
+  <div class="return-bar">
+    <div class="container">
+      <div><h3>Explore more enterprise solutions.</h3><p>See how I approach enterprise AI, automation, and secure agent systems.</p></div>
+      <a class="btn primary" href="../index.html#work">Back to selected work ↗</a>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span data-year>2026</span> Pragati Kumar · Engineering case study.</p>
+    <div class="footer-links">
+      <a href="https://github.com/pragati1698" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/pragatikr" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <a href="../index.html#contact">Contact ↗</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
